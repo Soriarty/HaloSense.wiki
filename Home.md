@@ -46,8 +46,13 @@ HaloSense is an open-source smart home presence sensor combining mmWave radar, P
 
 ### 🎯 Multi-Sensor Detection
 - **mmWave Radar** - Accurate presence detection (even stationary people)
-- **PIR Motion** - Traditional motion detection backup
+- **PIR Motion** - Fast motion detection for instant room entry trigger
 - **Ambient Light** - Lux measurement for smart lighting
+
+**Why Both Sensors?**
+- **PIR:** Instant (<0.1s) detection on room entry for immediate automations
+- **mmWave:** Continuous monitoring, detects even stationary people
+- **Combined:** Instant response + accurate presence tracking
 
 ### 🔌 Flexible Connectivity
 - **PoE** - Single cable for power + data
