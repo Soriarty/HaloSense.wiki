@@ -18,27 +18,32 @@ HaloSense is an open-source smart home presence sensor combining mmWave radar, P
 ## 🚀 Quick Navigation
 
 ### New to HaloSense?
-👉 **[Getting Started Guide](Getting-Started)** - Start here!
+
+- 👉 **[Getting Started Guide](Getting-Started)** - Start here!
 
 ### Ready to Build?
-🔧 **[Assembly Guide](Assembly-Guide)** - Step-by-step instructions
-🛒 **[Bill of Materials](Bill-of-Materials)** - What you need to buy
-📦 **[Installation Guide](Installation-Guide)** - Setup and configuration
+
+- 🔧 **[Assembly Guide](Assembly-Guide)** - Step-by-step instructions
+- 🛒 **[Bill of Materials](Bill-of-Materials)** - What you need to buy
+- 📦 **[Installation Guide](Installation-Guide)** - Setup and configuration
 
 ### Configure Your Device
-⚙️ **[ESPHome Setup](ESPHome-Setup)** - Firmware configuration
-🏠 **[Home Assistant Integration](Home-Assistant-Integration)** - Connect to HA
-🎨 **[Configuration Examples](Configuration-Examples)** - Copy-paste configs
+
+- ⚙️ **[ESPHome Setup](ESPHome-Setup)** - Firmware configuration
+- 🏠 **[Home Assistant Integration](Home-Assistant-Integration)** - Connect to HA
+- 🎨 **[Configuration Examples](Configuration-Examples)** - Copy-paste configs
 
 ### Need Help?
-❓ **[FAQ](FAQ)** - Frequently asked questions
-🐛 **[Troubleshooting](Troubleshooting)** - Common issues and solutions
-💬 **[Discussions](https://github.com/Soriarty/HaloSense/discussions)** - Ask the community
+
+- ❓ **[FAQ](FAQ)** - Frequently asked questions
+- 🐛 **[Troubleshooting](Troubleshooting)** - Common issues and solutions
+- 💬 **[Discussions](https://github.com/Soriarty/HaloSense/discussions)** - Ask the community
 
 ### For Developers
-💻 **[Contributing](https://github.com/Soriarty/HaloSense/blob/develop/CONTRIBUTING.md)** - How to contribute
-🔀 **[Git Flow](https://github.com/Soriarty/HaloSense/blob/develop/docs/development/git-flow.md)** - Development workflow
-📚 **[Technical Docs](https://github.com/Soriarty/HaloSense/tree/develop/docs)** - Deep technical details
+
+- 💻 **[Contributing](https://github.com/Soriarty/HaloSense/blob/develop/CONTRIBUTING.md)** - How to contribute
+- 🔀 **[Git Flow](https://github.com/Soriarty/HaloSense/blob/develop/docs/development/git-flow.md)** - Development workflow
+- 📚 **[Technical Docs](https://github.com/Soriarty/HaloSense/tree/develop/docs)** - Deep technical details
 
 ---
 
