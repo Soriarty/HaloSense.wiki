@@ -593,7 +593,7 @@ mqtt:
 
 - **ESPHome Documentation:** https://esphome.io/
 - **Home Assistant:** https://www.home-assistant.io/
-- **DFRobot C4001 Guide:** [C4001_TECHNICAL_GUIDE.md](sensors/dfrobot-c4001/C4001_TECHNICAL_GUIDE.md)
+- **DFRobot C4001 Guide:** [README.md](sensors/dfrobot-c4001/README.md)
 
 ---
 
