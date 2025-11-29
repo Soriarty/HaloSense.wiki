@@ -46,8 +46,8 @@ This document lists all components, quantities, and recommended suppliers for bu
 | Component | Description | Quantity | Approximate Cost | Supplier Links |
 |-----------|-------------|----------|------------------|----------------|
 | DFRobot C4001 (SEN0609) | 24GHz mmWave presence sensor | 1 | $15-20 | [DFRobot](https://www.dfrobot.com/product-2639.html), [Amazon](https://amazon.com) |
-| PIR Sensor | Motion detection (TBD model) | 1 | $1-3 | TBD |
-| Light Sensor | Ambient light/lux (TBD model) | 1 | $1-2 | TBD |
+| Panasonic EKMC1604111 | PIR motion sensor (wall type) | 1 | $3-5 | [Mouser](https://mouser.com), [DigiKey](https://digikey.com) |
+| ROHM BH1750FVI | Ambient light sensor (I2C) | 1 | $1-2 | [JLCPCB](https://jlcpcb.com) (C78960), [LCSC](https://lcsc.com) |
 
 ### Power Management
 

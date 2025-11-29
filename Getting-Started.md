@@ -36,8 +36,8 @@ Follow the **[Bill of Materials](Bill-of-Materials)** to order all required part
 - PCB (order from manufacturer using Gerber files)
 - DFRobot C4001 mmWave sensor
 - ESP32-POE components
-- PIR sensor (TBD)
-- Light sensor (TBD)
+- Panasonic EKMC1604111 PIR sensor
+- ROHM BH1750FVI light sensor
 
 ### Step 2: Assemble Hardware
 Follow the **[Assembly Guide](Assembly-Guide)** for step-by-step instructions.
@@ -77,7 +77,11 @@ See **[Home Assistant Integration](Home-Assistant-Integration)** for details.
 
 **Current status:** Work in Progress
 
-- ✅ mmWave sensor selected (DFRobot C4001)
+- ✅ All sensors selected and documented
+  - ✅ mmWave: DFRobot C4001
+  - ✅ PIR: Panasonic EKMC1604111
+  - ✅ Light: ROHM BH1750FVI
+- ✅ Power budget analysis complete
 - ✅ Development workflow established
 - 🔨 Hardware design in progress
 - 🔨 Firmware development in progress

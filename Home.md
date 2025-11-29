@@ -37,7 +37,7 @@ HaloSense is an open-source smart home presence sensor combining mmWave radar, P
 
 ### For Developers
 💻 **[Contributing](https://github.com/Soriarty/HaloSense/blob/develop/CONTRIBUTING.md)** - How to contribute
-🔀 **[Git Flow](https://github.com/Soriarty/HaloSense/blob/develop/docs/GITFLOW.md)** - Development workflow
+🔀 **[Git Flow](https://github.com/Soriarty/HaloSense/blob/develop/docs/development/git-flow.md)** - Development workflow
 📚 **[Technical Docs](https://github.com/Soriarty/HaloSense/tree/develop/docs)** - Deep technical details
 
 ---
@@ -72,14 +72,18 @@ HaloSense is an open-source smart home presence sensor combining mmWave radar, P
 
 **Completed:**
 - ✅ Project structure and documentation
-- ✅ mmWave sensor selection (DFRobot C4001)
+- ✅ Sensor selection and documentation (all 3 sensors)
+  - ✅ mmWave radar: DFRobot C4001 (SEN0609)
+  - ✅ PIR motion: Panasonic EKMC1604111
+  - ✅ Ambient light: ROHM BH1750FVI
+- ✅ Power budget analysis (1.3W typical, excellent PoE margin)
+- ✅ IP rating specifications (IP54 target for kitchen/bathroom)
 - ✅ Development workflow (Git Flow, Conventional Commits)
 - ✅ Wiki structure and templates
 
 **In Progress:**
-- 🔨 Hardware design (KiCad)
+- 🔨 Hardware design (KiCad PCB layout)
 - 🔨 Firmware development (ESPHome)
-- 🔨 Component selection (PIR, light sensors)
 
 **Planned:**
 - 📋 Enclosure design (3D models)
@@ -117,7 +121,7 @@ Commercial use requires separate licensing. [Learn more →](https://github.com/
 ---
 
 **Maintained by:** [@Soriarty](https://github.com/Soriarty)
-**Last Updated:** 2025-11-28
+**Last Updated:** 2025-11-29
 
 ---
 

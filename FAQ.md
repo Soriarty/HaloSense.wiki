@@ -22,7 +22,8 @@ HaloSense is an open-source smart home presence sensor combining mmWave radar, P
 ### Is HaloSense ready to build?
 
 ⚠️ **Not yet.** The project is in active development:
-- ✅ mmWave sensor selected
+- ✅ All sensors selected and documented
+- ✅ Power budget analysis complete
 - 🔨 Hardware design in progress
 - 🔨 Firmware development in progress
 - 📋 Enclosure design planned
@@ -35,10 +36,10 @@ Follow development on [GitHub](https://github.com/Soriarty/HaloSense).
 
 ### What sensors does HaloSense use?
 
-**Currently selected:**
+**Selected sensors:**
 - **mmWave:** DFRobot C4001 (SEN0609) - 24GHz FMCW radar
-- **PIR:** TBD (selection in progress)
-- **Light:** TBD (selection in progress)
+- **PIR:** Panasonic EKMC1604111 - Wall installation type, <0.1s response
+- **Light:** ROHM BH1750FVI - I2C ambient light sensor, 1-65,535 lx
 
 ### Can I use different sensors?
 
@@ -140,7 +141,7 @@ Via **ESPHome YAML configuration**. See:
 - Motion detection: up to 25m
 - Beam angle: 100° × 40°
 
-**PIR:** TBD (typically 5-7m)
+**PIR:** Three-step lens (12m / 6m / 3m detection zones), 105° horizontal coverage
 
 ### Can I adjust sensitivity?
 

@@ -123,11 +123,19 @@ Refer to [BOM (Bill of Materials)](bom.md) for complete list.
 3. Test with serial monitor before enclosing
 4. Document which GPIO pins are used
 
-#### Step 2.2: PIR Motion Sensor
-*Instructions TBD after component selection*
+#### Step 2.2: PIR Motion Sensor (Panasonic EKMC1604111)
+1. Mount through-hole sensor on PCB (ø0.45mm pins, 5.08mm P.C.D.)
+2. Solder pins to mainboard
+3. Connect external pull-down resistor (33kΩ, 0805 SMD) from OUT to GND
+4. Orient lens correctly (wall-optimized coverage: +6.6° / -49°)
+5. Note 30-second warmup period after power-on
 
-#### Step 2.3: Ambient Light Sensor
-*Instructions TBD after component selection*
+#### Step 2.3: Ambient Light Sensor (ROHM BH1750FVI)
+1. Solder BH1750FVI I2C sensor to mainboard
+2. Connect SDA, SCL, VCC (3.3V), GND
+3. Set I2C address via ADDR pin (0x23 for 'L', 0x5C for 'H')
+4. Test I2C communication before final assembly
+5. Position sensor for unobstructed light exposure
 
 ### Phase 3: Initial Testing
 
